@@ -1,0 +1,29 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+**/application-local.yml
+
+# Java / Maven
+**/target/
+**/*.log
+
+# React / Node
+**/node_modules/
+**/dist/
+
+# IDE files
+**/.idea/
+**/*.iml
+.vscode/
+
+# Git
+**/.git/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Generated Maven files
+**/effective-pom.txt

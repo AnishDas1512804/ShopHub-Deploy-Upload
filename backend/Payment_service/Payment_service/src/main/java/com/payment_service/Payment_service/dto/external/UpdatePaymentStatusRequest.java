@@ -1,0 +1,15 @@
+package com.payment_service.Payment_service.dto.external;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class UpdatePaymentStatusRequest {
+
+    private PaymentStatus paymentStatus;
+}
